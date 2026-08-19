@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+*.key
+*.pem
+
+# Cache
+.cache/
+cache/
+__pycache__/
+
+# Generated audio/video
+*.mp4
+*.wav
+*.mp3
+*.m4a
+*.avi
+*.mov
+*.mkv
+
+# Generated output
+output/
+submission/
+
+# Temporary files
+tmp/
+temp/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
